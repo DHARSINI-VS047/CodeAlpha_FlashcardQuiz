@@ -1,56 +1,95 @@
-# Welcome to your Expo app 👋
+# Flashcard Quiz App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A simple and interactive mobile application developed using React Native and Expo as part of the CodeAlpha App Development Internship.
 
-## Get started
+The app helps users learn and revise topics through digital flashcards. Users can create their own flashcards, view questions, reveal answers, and manage their cards easily.
 
-1. Install dependencies
+## Features
 
-   ```bash
-   npm install
-   ```
+- **View Flashcards:** Display questions one at a time.
+- **Show Answer:** Reveal the answer by tapping the Show Answer button.
+- **Next and Previous:** Navigate between flashcards.
+- **Add Flashcards:** Create new questions and answers.
+- **Edit Flashcards:** Update existing flashcards.
+- **Delete Flashcards:** Remove unwanted flashcards.
+- **Local Storage:** Save flashcards using AsyncStorage.
+- **Data Persistence:** Retain saved flashcards after closing and reopening the application.
 
-2. Start the app
+## Technologies Used
 
-   ```bash
-   npx expo start
-   ```
+- React Native
+- Expo
+- TypeScript
+- JavaScript
+- AsyncStorage
+- Visual Studio Code
 
-In the output, you'll find options to open the app in a
+## Installation and Setup
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+### Prerequisites
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+- Node.js and npm
+- Visual Studio Code
+- Expo Go on an Android device
 
-## Get a fresh project
-
-When you're ready, run:
+### 1. Clone the Repository
 
 ```bash
-npm run reset-project
+git clone https://github.com/DHARSINI-VS047/CodeAlpha_FlashcardQuiz.git
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+### 2. Navigate to the Project Folder
 
-### Other setup steps
+```bash
+cd CodeAlpha_FlashcardQuiz
+```
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+### 3. Install Dependencies
 
-## Learn more
+```bash
+npm install
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+### 4. Start the Application
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```bash
+npx expo start
+```
 
-## Join the community
+### 5. Run on Android
 
-Join our community of developers creating universal apps.
+Scan the QR code displayed in the terminal using the Expo Go application on your Android phone.
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## Project Structure
+
+```text
+codealpha-flashcard-quiz/
+├── src/
+│   └── app/
+│       └── index.tsx
+├── assets/
+├── package.json
+├── package-lock.json
+└── README.md
+```
+
+## Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- Developing mobile applications using React Native.
+- Understanding components and application navigation.
+- Managing application state.
+- Implementing Create, Read, Update and Delete (CRUD) operations.
+- Using AsyncStorage for local data storage.
+- Testing mobile applications on an Android device.
+
+## Project Repository
+
+**GitHub:** https://github.com/DHARSINI-VS047/CodeAlpha_FlashcardQuiz
+
+## Internship
+
+**Internship:** CodeAlpha App Development Internship
+
+**Project:** Flashcard Quiz App
